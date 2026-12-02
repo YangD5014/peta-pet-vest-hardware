@@ -1,0 +1,2371 @@
+** Drc report for peta_vest_main.kicad_pcb **
+** Created on 2026-12-01T17:55:05 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 474 DRC violations **
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(40.0000 mm, 2.8000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 12.0000 mm
+    @(51.0000 mm, 2.2000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 6.7882 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SDA 和 I2C_SCL)
+    Local override; error
+    @(52.0000 mm, 2.8000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 5.9397 mm
+    @(51.0000 mm, 2.2000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 6.7882 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(52.0000 mm, 2.8000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 5.9397 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(56.2000 mm, 7.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.0500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(55.8000 mm, 7.0000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.9500 mm
+    @(56.2000 mm, 7.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.0500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(55.8000 mm, 7.0000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.9500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SDA 和 I2C_SCL)
+    Local override; error
+    @(59.2500 mm, 8.2000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 6.0811 mm
+    @(62.4000 mm, 11.4500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 0.0500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(59.2500 mm, 8.2000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 6.0811 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SDA 和 I2C_SCL)
+    Local override; error
+    @(62.7000 mm, 43.5000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.1500 mm
+    @(62.7000 mm, 41.9000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.4500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.7000 mm, 43.5000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.1500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.7000 mm, 41.9000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.4500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(18.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 4.2500 mm
+    @(28.0000 mm, 38.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 15.5563 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(40.0000 mm, 5.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(40.0000 mm, 2.8000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 12.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(38.0000 mm, 5.0000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 2.8000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(22.5000 mm, 36.5000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 0.7071 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(38.0000 mm, 5.0000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(40.0000 mm, 5.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 2.2000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(58.0000 mm, 12.5000 mm): 走线 [+3V3] (B.Cu), 长度: 0.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(41.6000 mm, 27.1000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 0.9000 mm
+    @(41.6000 mm, 26.2000 mm): 走线 [TF_CS] (B.Cu), 长度: 2.1000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 27.1000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 0.9000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(56.6000 mm, 12.5000 mm): 走线 [+3V3] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(18.0000 mm, 40.0000 mm): 过孔 [+BATT] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(56.6000 mm, 12.5000 mm): 走线 [+3V3] (B.Cu), 长度: 1.4000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.5000 mm, 29.5000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 6.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(33.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 3.5000 mm
+    @(34.5000 mm, 31.5000 mm): 走线 [+3V3] (B.Cu), 长度: 2.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(18.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 4.2500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(30.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 3.0000 mm
+    @(30.9500 mm, 8.1500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 33.7500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(30.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 3.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 3.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(34.5000 mm, 31.5000 mm): 走线 [+3V3] (B.Cu), 长度: 2.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 I2S_BCLK)
+    Local override; error
+    @(52.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+    @(44.5000 mm, 27.5000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 13.4350 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(34.5000 mm, 31.5000 mm): 走线 [+3V3] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 33.0000 mm): 走线 [+3V3] (B.Cu), 长度: 2.1213 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 +3V3 和 GND)
+    Local override; error
+    @(36.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 11.6000 mm
+    @(36.0000 mm, 36.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 11.6000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(60.7000 mm, 34.7000 mm): 走线 [+3V3] (B.Cu), 长度: 0.6000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(61.0000 mm, 35.0000 mm): 走线 [+3V3] (B.Cu), 长度: 0.4243 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 +3V3 和 SPI_MOSI)
+    Local override; error
+    @(61.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 9.6000 mm
+    @(52.6500 mm, 36.6500 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 8.0500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(61.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 +3V3 和 I2S_LRCK)
+    Local override; error
+    @(28.5000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 32.5000 mm
+    @(45.0000 mm, 40.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 6.3640 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.5000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 32.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(61.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 9.6000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(26.9000 mm, 43.3000 mm): 走线 [+3V3] (B.Cu), 长度: 1.8385 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.2000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 0.3000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(23.1000 mm, 42.6000 mm): 走线 [+BATT] (B.Cu), 长度: 0.7000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(23.1000 mm, 42.6000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0250 mm)
+    Rule: 网络类 'Default'; error
+    @(30.2500 mm, 19.0000 mm): F.Cu 上 U4 的焊盘 [SPI_SCK]
+    @(30.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1000 mm)
+    Rule: 网络类 'Default'; error
+    @(51.0000 mm, 2.2000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 6.7882 mm
+    @(56.2000 mm, 7.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.0500 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0500 mm)
+    Rule: 网络类 'Default'; error
+    @(30.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 0.0000 mm
+    @(30.9500 mm, 8.1500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 33.7500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(51.0000 mm, 2.2000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 6.7882 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(18.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(17.0000 mm, 44.0000 mm): 走线 [+BATT] (B.Cu), 长度: 3.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(17.0000 mm, 44.0000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(11.0000 mm, 44.0000 mm): 走线 [+BATT] (B.Cu), 长度: 6.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(21.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 2.9698 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0500 mm)
+    Rule: 网络类 'Default'; error
+    @(57.5000 mm, 15.5000 mm): 走线 [GND] (B.Cu), 长度: 6.3640 mm
+    @(62.4000 mm, 11.5000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 30.1000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(4.5000 mm, 21.0000 mm): 走线 [+BATT] (B.Cu), 长度: 16.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(17.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 1.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(18.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 3.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(14.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(18.0000 mm, 40.0000 mm): 过孔 [+BATT] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(12.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 2.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(9.0000 mm, 43.5000 mm): 走线 [+BATT] (B.Cu), 长度: 4.2426 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(6.0000 mm, 43.5000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(6.0000 mm, 43.5000 mm): 走线 [+BATT] (B.Cu), 长度: 3.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1000 mm)
+    Rule: 网络类 'Default'; error
+    @(38.0000 mm, 2.2000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 13.0000 mm
+    @(49.0000 mm, 5.0000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 2.4000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(4.5000 mm, 21.0000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.5000 mm, 42.5000 mm): 走线 [VIB] (B.Cu), 长度: 2.9155 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(49.0000 mm, 24.0000 mm): 走线 [VIB] (B.Cu), 长度: 2.1213 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(51.0000 mm, 41.5000 mm): 走线 [LED_DO] (B.Cu), 长度: 2.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(38.0000 mm, 2.2000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 13.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(51.0000 mm, 28.0000 mm): 走线 [LED_DO] (B.Cu), 长度: 13.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(47.0000 mm, 24.0000 mm): 走线 [LED_DO] (B.Cu), 长度: 5.6569 mm
+    @(49.0000 mm, 24.0000 mm): 走线 [VIB] (B.Cu), 长度: 2.1213 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.0000 mm, 24.0000 mm): 走线 [LED_DO] (B.Cu), 长度: 5.6569 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(28.1000 mm, 36.5000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 5.6000 mm
+    @(28.6000 mm, 37.6000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 14.9907 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.1000 mm, 36.5000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 5.6000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.0000 mm, 2.6000 mm): 过孔 [MIC_ENV] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(62.0000 mm, 2.6000 mm): 过孔 [MIC_ENV] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(60.5000 mm, 2.6000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 1.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(14.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 1.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(49.0000 mm, 5.0000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 2.4000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(49.0000 mm, 2.6000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 11.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(49.0000 mm, 5.0000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2S_DIN 和 TF_CS)
+    Local override; error
+    @(41.5000 mm, 28.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 14.5000 mm
+    @(41.6000 mm, 26.2000 mm): 走线 [TF_CS] (B.Cu), 长度: 2.1000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(43.5000 mm, 26.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 2.8284 mm
+    @(41.6000 mm, 26.2000 mm): 走线 [TF_CS] (B.Cu), 长度: 2.1000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.5000 mm, 28.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 14.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(43.5000 mm, 26.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 2.8284 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(41.0000 mm, 24.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 3.2016 mm
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.0000 mm, 24.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 3.2016 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(38.6000 mm, 45.4000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 0.6185 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(38.6000 mm, 45.4000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.5000 mm, 42.5000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 4.1012 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(62.0000 mm, 2.6000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 47.9418 mm
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.5000 mm, 42.5000 mm): 过孔 [I2S_DIN] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(41.5000 mm, 42.5000 mm): 过孔 [I2S_DIN] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0500 mm)
+    Rule: 网络类 'Default'; error
+    @(43.5000 mm, 26.0000 mm): 过孔 [I2S_DIN] (F.Cu - B.Cu)
+    @(44.0000 mm, 25.0000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 1.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.0000 mm, 2.6000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 47.9418 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(40.0000 mm, 45.1000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 0.1500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(43.5000 mm, 26.0000 mm): 过孔 [I2S_DIN] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(40.5000 mm, 44.6000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 0.7071 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(17.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(30.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(43.5000 mm, 26.0000 mm): 过孔 [I2S_DIN] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0500 mm)
+    Rule: 网络类 'Default'; error
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+    @(44.5000 mm, 27.5000 mm): 过孔 [I2S_BCLK] (F.Cu - B.Cu)
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(44.5000 mm, 27.5000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 13.4350 mm
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(4.5000 mm, 37.5000 mm): 走线 [+BATT] (B.Cu), 长度: 9.1924 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0283 mm)
+    Rule: 网络类 'Default'; error
+    @(43.0000 mm, 24.0000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 3.8079 mm
+    @(41.0000 mm, 24.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 3.2016 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(44.5000 mm, 27.5000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 13.4350 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(43.0000 mm, 24.0000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 3.8079 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(53.5000 mm, 12.5000 mm): 走线 [I2S_DOUT] (B.Cu), 长度: 0.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(39.5000 mm, 26.5000 mm): 走线 [I2S_DOUT] (B.Cu), 长度: 19.7990 mm
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.5000 mm, 25.5000 mm): 走线 [VIB] (B.Cu), 长度: 17.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(39.0000 mm, 24.0000 mm): 走线 [I2S_DOUT] (B.Cu), 长度: 2.5495 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(30.4000 mm, 16.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 22.4000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(44.5000 mm, 27.5000 mm): 过孔 [I2S_BCLK] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(22.0000 mm, 37.0000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 1.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(36.0000 mm, 19.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 2.6306 mm
+    @(33.0000 mm, 17.6000 mm): 走线 [TF_CS] (B.Cu), 长度: 12.1622 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(40.5000 mm, 44.5000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 0.1000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(44.5000 mm, 27.5000 mm): 过孔 [I2S_BCLK] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.4000 mm, 14.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 20.4000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(45.0000 mm, 40.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 6.3640 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(36.0000 mm, 19.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 2.6000 mm
+    @(33.0000 mm, 17.6000 mm): 走线 [TF_CS] (B.Cu), 长度: 12.1622 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(55.3000 mm, 38.9000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 2.3000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(39.5000 mm, 26.5000 mm): 走线 [I2S_DOUT] (B.Cu), 长度: 19.7990 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 4.2426 mm
+    @(30.9500 mm, 8.1500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 33.7500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(55.3000 mm, 38.9000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 4.2426 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(45.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 8.0000 mm
+    @(47.5000 mm, 30.5000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 4.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 19.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 2.6000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(39.5000 mm, 26.5000 mm): 过孔 [I2S_DOUT] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 7.0711 mm
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 4.2426 mm
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(39.5000 mm, 26.5000 mm): 过孔 [I2S_DOUT] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(44.0000 mm, 29.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 1.4142 mm
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 7.0711 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(54.0000 mm, 18.0000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 4.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(53.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 19.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 2.6306 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(45.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 8.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0500 mm)
+    Rule: 网络类 'Default'; error
+    @(53.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 8.4000 mm
+    @(48.0000 mm, 32.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5761 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(44.0000 mm, 25.0000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 1.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(53.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 8.4000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(52.0000 mm, 30.5000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 2.8284 mm
+    @(45.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 8.0000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(54.0000 mm, 32.5000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 5.4000 mm
+    @(52.6500 mm, 36.6500 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 8.0500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(52.0000 mm, 30.5000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 2.8284 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(54.0000 mm, 32.5000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 5.4000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(44.0000 mm, 29.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 1.4142 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(45.0000 mm, 28.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 3.5355 mm
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(45.0000 mm, 28.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 3.5355 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(41.0000 mm, 24.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 5.6569 mm
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.0000 mm, 24.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 5.6569 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(52.6500 mm, 36.6500 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 8.0500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0500 mm)
+    Rule: 网络类 'Default'; error
+    @(47.0000 mm, 31.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 7.9903 mm
+    @(53.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 8.4000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.0000 mm, 31.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 7.9903 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(44.0000 mm, 26.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 0.0000 mm
+    @(41.0000 mm, 24.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 5.6569 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(45.0000 mm, 31.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 2.0000 mm
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(45.0000 mm, 31.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 2.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(38.0000 mm, 24.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 9.8995 mm
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(38.0000 mm, 24.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 9.8995 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(52.6500 mm, 36.6500 mm): 走线 [SPI_SCK] (B.Cu), 长度: 2.6500 mm
+    @(53.0000 mm, 30.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 8.4000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(52.6500 mm, 36.6500 mm): 走线 [SPI_SCK] (B.Cu), 长度: 2.6500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(48.0000 mm, 32.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5761 mm
+    @(51.0000 mm, 28.0000 mm): 走线 [LED_DO] (B.Cu), 长度: 13.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(48.0000 mm, 32.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5761 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(47.0000 mm, 32.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 1.0000 mm
+    @(47.5000 mm, 25.5000 mm): 走线 [VIB] (B.Cu), 长度: 17.0000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.0000 mm, 32.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 1.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_SCK 和 TF_CS)
+    Local override; error
+    @(39.0000 mm, 24.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 11.3137 mm
+    @(33.0000 mm, 17.6000 mm): 走线 [TF_CS] (B.Cu), 长度: 12.1622 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(39.0000 mm, 24.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 11.3137 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.0000 mm, 5.0000 mm): 走线 [PWR_EN] (B.Cu), 长度: 2.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(45.0000 mm, 28.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 0.0000 mm
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.0000 mm, 5.0000 mm): 走线 [PWR_EN] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(47.5000 mm, 30.5000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 4.5000 mm
+    @(51.0000 mm, 28.0000 mm): 走线 [LED_DO] (B.Cu), 长度: 13.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(45.0000 mm, 28.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(44.0000 mm, 26.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(47.5000 mm, 30.5000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 4.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 11.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 3.0594 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0500 mm)
+    Rule: 网络类 'Default'; error
+    @(44.0000 mm, 26.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 3.0000 mm
+    @(44.5000 mm, 27.5000 mm): 过孔 [I2S_BCLK] (F.Cu - B.Cu)
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(44.0000 mm, 26.5000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 3.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 11.6000 mm): 过孔 [SPI_MISO] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(33.0000 mm, 11.6000 mm): 过孔 [SPI_MISO] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 TF_CS 和 I2S_DIN)
+    Local override; error
+    @(41.6000 mm, 28.3000 mm): 过孔 [TF_CS] (F.Cu - B.Cu)
+    @(41.5000 mm, 28.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 14.5000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(33.0000 mm, 11.6000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 12.1622 mm
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(43.0000 mm, 24.0000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 1.4142 mm
+    @(43.0000 mm, 24.0000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 3.8079 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(55.3000 mm, 37.9000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 0.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 11.6000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 12.1622 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(41.6000 mm, 20.2000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 6.9000 mm
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_MISO 和 SPI_MOSI)
+    Local override; error
+    @(41.6000 mm, 27.1000 mm): 过孔 [SPI_MISO] (F.Cu - B.Cu)
+    @(38.0000 mm, 24.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 9.8995 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 28.3000 mm): 过孔 [TF_CS] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(41.6000 mm, 28.3000 mm): 过孔 [TF_CS] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 20.2000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 6.9000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 27.1000 mm): 过孔 [SPI_MISO] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(41.6000 mm, 28.3000 mm): 走线 [TF_CS] (B.Cu), 长度: 0.9000 mm
+    @(38.0000 mm, 24.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 9.8995 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 17.0000 mm): 走线 [TF_CS] (B.Cu), 长度: 3.0594 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(41.6000 mm, 27.1000 mm): 过孔 [SPI_MISO] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 TF_CS 和 SPI_MOSI)
+    Local override; error
+    @(33.0000 mm, 17.6000 mm): 走线 [TF_CS] (B.Cu), 长度: 12.1622 mm
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 28.3000 mm): 走线 [TF_CS] (B.Cu), 长度: 0.9000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(43.0000 mm, 24.0000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 1.4142 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(33.0000 mm, 13.6000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 12.1622 mm
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 13.6000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 12.1622 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_MOSI 和 SPI_SCK)
+    Local override; error
+    @(36.0000 mm, 13.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.0594 mm
+    @(33.0000 mm, 9.6000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 12.1622 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 13.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.0594 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 13.6000 mm): 过孔 [SPI_MOSI] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_MOSI 和 TF_CS)
+    Local override; error
+    @(41.6000 mm, 25.9000 mm): 过孔 [SPI_MOSI] (F.Cu - B.Cu)
+    @(33.0000 mm, 17.6000 mm): 走线 [TF_CS] (B.Cu), 长度: 12.1622 mm
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(33.0000 mm, 13.6000 mm): 过孔 [SPI_MOSI] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 25.9000 mm): 过孔 [SPI_MOSI] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(41.6000 mm, 25.9000 mm): 过孔 [SPI_MOSI] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_SCK 和 GND)
+    Local override; error
+    @(41.6000 mm, 24.7000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(42.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_SCK 和 SPI_MOSI)
+    Local override; error
+    @(41.6000 mm, 24.7000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 TF_CS 和 SPI_MOSI)
+    Local override; error
+    @(41.6000 mm, 26.2000 mm): 走线 [TF_CS] (B.Cu), 长度: 2.1000 mm
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 24.7000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 26.2000 mm): 走线 [TF_CS] (B.Cu), 长度: 2.1000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(41.6000 mm, 24.7000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_SCK 和 I2C_SDA)
+    Local override; error
+    @(33.0000 mm, 9.6000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 12.1622 mm
+    @(33.2000 mm, 9.5000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 9.6000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 12.1622 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(55.3000 mm, 37.9000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 1.3000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_MOSI 和 TF_CS)
+    Local override; error
+    @(41.6000 mm, 25.9000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 0.9000 mm
+    @(33.0000 mm, 17.6000 mm): 走线 [TF_CS] (B.Cu), 长度: 12.1622 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 17.6000 mm): 走线 [TF_CS] (B.Cu), 长度: 12.1622 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 25.9000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 0.9000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(36.0000 mm, 9.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 3.0594 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 18.2000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 6.5000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(41.6000 mm, 24.7000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 0.9000 mm
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(23.8000 mm, 34.0000 mm): 走线 [SCL1] (B.Cu), 长度: 10.5500 mm
+    @(26.0000 mm, 37.0000 mm): 走线 [SDA1] (B.Cu), 长度: 4.2426 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(23.8000 mm, 34.0000 mm): 走线 [SCL1] (B.Cu), 长度: 10.5500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(23.0000 mm, 34.0000 mm): 走线 [SDA1] (B.Cu), 长度: 10.2500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1000 mm)
+    Rule: 网络类 'Default'; error
+    @(26.0000 mm, 37.0000 mm): 走线 [SDA1] (B.Cu), 长度: 4.2426 mm
+    @(26.4000 mm, 37.2500 mm): 走线 [SCL1] (B.Cu), 长度: 0.6500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(26.0000 mm, 37.0000 mm): 走线 [SDA1] (B.Cu), 长度: 4.2426 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 9.6000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(26.4000 mm, 36.6000 mm): 走线 [SCL1] (B.Cu), 长度: 3.6770 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 SDA1 和 I2C_SDA)
+    Local override; error
+    @(30.3500 mm, 41.9000 mm): 走线 [SDA1] (B.Cu), 长度: 6.1518 mm
+    @(30.2500 mm, 41.9000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(33.0000 mm, 9.6000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(30.3500 mm, 41.9000 mm): 走线 [SDA1] (B.Cu), 长度: 6.1518 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1272 mm)
+    Rule: 网络类 'Default'; error
+    @(28.7500 mm, 37.6000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 0.1500 mm
+    @(32.3500 mm, 41.9000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 5.5154 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.7500 mm, 37.6000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 0.1500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1950 mm)
+    Rule: 网络类 'Default'; error
+    @(33.0500 mm, 41.9000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 6.0811 mm
+    @(32.3500 mm, 41.9000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 5.5154 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0500 mm, 41.9000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 6.0811 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(17.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 3.7500 mm
+    @(18.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 4.2500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(17.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 3.7500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.6000 mm, 37.6000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 14.9907 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 FPC_I2C_SDA 和 SCL1)
+    Local override; error
+    @(28.0000 mm, 38.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 15.5563 mm
+    @(26.4000 mm, 37.2500 mm): 走线 [SCL1] (B.Cu), 长度: 0.6500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(26.4000 mm, 37.2500 mm): 走线 [SCL1] (B.Cu), 长度: 0.6500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1272 mm)
+    Rule: 网络类 'Default'; error
+    @(32.3500 mm, 41.9000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 5.5154 mm
+    @(28.6000 mm, 37.6000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 14.9907 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1272 mm)
+    Rule: 网络类 'Default'; error
+    @(28.4500 mm, 38.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 0.4500 mm
+    @(28.6000 mm, 37.6000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 14.9907 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(32.3500 mm, 41.9000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 5.5154 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(30.9500 mm, 8.1500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 33.7500 mm
+    @(32.3500 mm, 41.9000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 5.5154 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.4500 mm, 38.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 0.4500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1000 mm)
+    Rule: 网络类 'Default'; error
+    @(26.0000 mm, 37.5500 mm): 走线 [SDA1] (B.Cu), 长度: 0.5500 mm
+    @(26.4000 mm, 37.2500 mm): 走线 [SCL1] (B.Cu), 长度: 0.6500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(30.9500 mm, 8.1500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 33.7500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(31.6000 mm, 7.5000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 0.9192 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(30.2500 mm, 12.4500 mm): 走线 [I2C_SDA] (B.Cu), 长度: 29.4500 mm
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 7.0711 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(30.2500 mm, 12.4500 mm): 走线 [I2C_SDA] (B.Cu), 长度: 29.4500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1500 mm)
+    Rule: 网络类 'Default'; error
+    @(30.2500 mm, 41.9000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(29.5500 mm, 41.9000 mm): F.Cu 上 U7 的焊盘 [+3V3]
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(31.6000 mm, 7.5000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(28.0000 mm, 38.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 15.5563 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(30.2500 mm, 41.9000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.0000 mm, 17.6000 mm): 过孔 [TF_CS] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(30.2500 mm, 41.9000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(26.0000 mm, 37.5500 mm): 走线 [SDA1] (B.Cu), 长度: 0.5500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(33.2000 mm, 9.5000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 4.1719 mm
+    @(33.0000 mm, 9.6000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 12.1622 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1157 mm)
+    Rule: 网络类 'Default'; error
+    @(31.0500 mm, 41.9000 mm): 走线 [SCL1] (B.Cu), 长度: 6.5761 mm
+    @(30.2500 mm, 41.9000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.2000 mm, 9.5000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 4.1719 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(41.6000 mm, 24.7000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 0.9000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(40.0000 mm, 2.8000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.0000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(31.6000 mm, 7.5000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.4000 mm, 11.5000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 30.1000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(33.0000 mm, 17.6000 mm): 过孔 [TF_CS] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SCL 和 I2C_SDA)
+    Local override; error
+    @(59.7500 mm, 8.8000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 3.7477 mm
+    @(59.2500 mm, 8.2000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 6.0811 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SDA 和 SPI_SCK)
+    Local override; error
+    @(33.2000 mm, 9.5000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(33.0000 mm, 9.6000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SDA 和 SPI_SCK)
+    Local override; error
+    @(33.2000 mm, 9.5000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(36.0000 mm, 9.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 3.0594 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.4000 mm, 44.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 0.7159 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(59.7500 mm, 8.8000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 3.7477 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(31.0500 mm, 41.9000 mm): 走线 [SCL1] (B.Cu), 长度: 6.5761 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.4000 mm, 11.4500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 0.0500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SDA 和 I2C_SCL)
+    Local override; error
+    @(62.4000 mm, 44.0000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(62.7000 mm, 43.3500 mm): F.Cu 上 U6 的焊盘 [I2C_SCL]
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(33.2000 mm, 9.5000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(33.2000 mm, 9.5000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[shorting_items]: 短路了两个不同网络的项目 (网络 I2C_SDA 和 I2C_SCL)
+    Local override; error
+    @(63.6000 mm, 42.6000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.2728 mm
+    @(62.7000 mm, 41.9000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.4500 mm
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(63.6000 mm, 42.6000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.2728 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(63.6000 mm, 12.5000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 30.1000 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(63.5500 mm, 12.5000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 0.0500 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1031 mm)
+    Rule: 网络类 'Default'; error
+    @(59.2500 mm, 8.2000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(59.7500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [I2C_SCL]
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.4000 mm, 41.6000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 0.4243 mm
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(59.2500 mm, 8.2000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1810 mm)
+    Rule: 网络类 'Default'; error
+    @(59.7500 mm, 8.8000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+    @(59.2500 mm, 8.2000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(59.2500 mm, 8.2000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1810 mm)
+    Rule: 网络类 'Default'; error
+    @(59.7500 mm, 8.8000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+    @(59.2500 mm, 8.2000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(59.7500 mm, 8.8000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(59.7500 mm, 8.8000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[clearance]: 间距违规 (填充区 间距 0.5000 mm; 实际 0.0000 mm)
+    Local override; error
+    @(62.4000 mm, 44.0000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(62.4000 mm, 44.0000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(62.7000 mm, 43.3500 mm): F.Cu 上 U6 的焊盘 [I2C_SCL]
+    @(62.4000 mm, 44.0000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+[shorting_items]: 短路了两个不同网络的项目 (网络 SPI_SCK 和 GND)
+    Local override; error
+    @(42.5000 mm, 24.7000 mm): F.Cu 上 J3 的焊盘 [SPI_SCK]
+    @(42.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(42.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(41.6000 mm, 24.7000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+[shorting_items]: 短路了两个不同网络的项目 (网络 LED_DO 和 +3V3)
+    Local override; error
+    @(51.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [LED_DO]
+    @(52.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [+3V3]
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 +3V3)
+    Local override; error
+    @(53.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [GND]
+    @(52.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [+3V3]
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.1750 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(30.2500 mm, 19.0000 mm): F.Cu 上 U4 的焊盘 [SPI_SCK]
+    @(30.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.0750 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(3.0000 mm, 0.0000 mm): Edge.Cuts 上的 线段
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(41.6000 mm, 24.7000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(42.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(62.4000 mm, 44.0000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(62.7000 mm, 43.3500 mm): F.Cu 上 U6 的焊盘 [I2C_SCL]
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(30.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+    @(30.2500 mm, 19.0000 mm): F.Cu 上 U4 的焊盘 [SPI_SCK]
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(42.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(42.5000 mm, 24.7000 mm): F.Cu 上 J3 的焊盘 [SPI_SCK]
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(51.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [LED_DO]
+    @(52.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [+3V3]
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(52.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [+3V3]
+    @(53.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [GND]
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(59.7500 mm, 8.8000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(31.6000 mm, 7.5000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(33.0000 mm, 13.6000 mm): 过孔 [SPI_MOSI] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(41.6000 mm, 25.9000 mm): 过孔 [SPI_MOSI] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(33.0000 mm, 17.6000 mm): 过孔 [TF_CS] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(41.6000 mm, 28.3000 mm): 过孔 [TF_CS] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(33.0000 mm, 11.6000 mm): 过孔 [SPI_MISO] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(41.6000 mm, 27.1000 mm): 过孔 [SPI_MISO] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(39.5000 mm, 26.5000 mm): 过孔 [I2S_DOUT] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(44.5000 mm, 27.5000 mm): 过孔 [I2S_BCLK] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(41.5000 mm, 42.5000 mm): 过孔 [I2S_DIN] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(43.5000 mm, 26.0000 mm): 过孔 [I2S_DIN] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(62.0000 mm, 2.6000 mm): 过孔 [MIC_ENV] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(24.0000 mm, 24.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(30.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(52.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(36.0000 mm, 36.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(58.0000 mm, 30.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(0.2000 mm, 0.2000 mm): 填充区[GND]在 B.Cu 上, 优先级 0
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(66.0000 mm, 45.0000 mm): Edge.Cuts 上的 线段
+    @(60.0000 mm, 47.4500 mm): U6 的封装文本 (PCF8563 RTC),
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(66.0000 mm, 3.0000 mm): Edge.Cuts 上的 线段
+    @(60.0000 mm, 17.5000 mm): J4 的 矩形, 位于 F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(63.0000 mm, 48.0000 mm): Edge.Cuts 上的 线段
+    @(39.0000 mm, 47.7000 mm): MK1 的封装文本 (Mic (talkback)),
+[hole_to_hole]: 钻孔太靠近其他孔 (电路板配置约束 最小 0.2500 mm; 实际 0.0000 mm)
+    Rule: 电路板配置约束; warning
+    @(33.2000 mm, 9.5000 mm): 过孔 [I2C_SDA] (F.Cu - B.Cu)
+    @(33.0000 mm, 9.6000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(6.0000 mm, 42.0000 mm): 封装 J1
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(5.5000 mm, 21.0000 mm): 封装 J2
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(16.0000 mm, 42.0000 mm): 封装 U1
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(25.0000 mm, 42.0000 mm): 封装 U2
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(16.0000 mm, 15.0000 mm): 封装 U3
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(43.0000 mm, 16.0000 mm): 封装 U4
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(58.0000 mm, 36.0000 mm): 封装 U5
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(51.0000 mm, 27.0000 mm): 封装 J3
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(60.0000 mm, 44.0000 mm): 封装 U6
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(32.0000 mm, 40.0000 mm): 封装 U7
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(32.0000 mm, 33.0000 mm): 封装 Q1
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(56.0000 mm, 14.0000 mm): 封装 U8
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(63.0000 mm, 20.0000 mm): 封装 J4
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(39.0000 mm, 44.5000 mm): 封装 MK1
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(13.0000 mm, 27.0000 mm): 封装 FPC-IMU
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(13.0000 mm, 34.0000 mm): 封装 FPC-BIO
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(21.0000 mm, 38.0000 mm): 封装 J5
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(52.0000 mm, 44.0000 mm): 封装 J6
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(46.0000 mm, 44.0000 mm): 封装 J7
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(59.0000 mm, 7.0000 mm): 封装 FPC-OLED
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(20.0000 mm, 44.2000 mm): 封装 C1
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(23.0000 mm, 44.4000 mm): 封装 C2
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(22.0000 mm, 39.8000 mm): 封装 C3
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(28.0000 mm, 38.8000 mm): 封装 C4
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(35.0000 mm, 42.6000 mm): 封装 C5
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(38.0000 mm, 41.0000 mm): 封装 R1
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(30.0000 mm, 30.2000 mm): 封装 R2
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(36.0000 mm, 29.0000 mm): 封装 C6
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(48.0000 mm, 41.0000 mm): 封装 R3
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(26.0000 mm, 36.0000 mm): 封装 C7
+[lib_footprint_issues]: 当前配置中不包含封装库 'LIB'
+    Local override; warning
+    @(41.0000 mm, 43.8000 mm): 封装 R4
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(6.0000 mm, 46.7000 mm): J1 的封装文本 (USB-C 5V in),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(5.5000 mm, 24.7000 mm): J2 的封装文本 (Battery 1800mAh),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(16.0000 mm, 46.2000 mm): U1 的封装文本 (TP4056 + DW01A),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(25.0000 mm, 46.7000 mm): U2 的封装文本 (AMS1117-3.3),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(16.0000 mm, 22.7000 mm): U3 的封装文本 (ATGM336H GPS+BDS),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(43.0000 mm, 26.2000 mm): U4 的封装文本 (ESP32-S3-WROOM-1-N8R8),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(58.0000 mm, 40.2000 mm): U5 的封装文本 (W25Q64 SPI Flash),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(51.0000 mm, 34.2000 mm): J3 的封装文本 (MicroSD (SPI)),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(60.0000 mm, 47.4500 mm): U6 的封装文本 (PCF8563 RTC),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(32.0000 mm, 44.2000 mm): U7 的封装文本 (TCA9548A I2C mux),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(32.0000 mm, 36.4500 mm): Q1 的封装文本 (SI2302 power gate),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(56.0000 mm, 17.9500 mm): U8 的封装文本 (PAM8403),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(63.0000 mm, 23.7000 mm): J4 的封装文本 (Speaker 8R),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(39.0000 mm, 47.7000 mm): MK1 的封装文本 (Mic (talkback)),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(13.0000 mm, 30.2000 mm): FPC-IMU 的封装文本 (FPC IMU x6 (0.5mm)),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(13.0000 mm, 37.2000 mm): FPC-BIO 的封装文本 (FPC MAX30102+TMP117),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(21.0000 mm, 40.9500 mm): J5 的封装文本 (Collar mic),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(52.0000 mm, 47.2000 mm): J6 的封装文本 (WS2812 strip),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(46.0000 mm, 47.2000 mm): J7 的封装文本 (Vib motor),
+[text_height]: 文字高度超出范围 (<电路板配置> 中的 "丝印文本高度" 约束 最小高度 0.8000 mm; 实际 0.7000 mm)
+    Rule: <电路板配置> 中的 "丝印文本高度" 约束; warning
+    @(59.0000 mm, 10.2000 mm): FPC-OLED 的封装文本 (OLED 1.54in I2C),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(7.5000 mm, 8.5000 mm): U3 的 矩形, 位于 F.Silkscreen
+    @(2.5000 mm, 18.5000 mm): J2 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(43.0000 mm, 3.5000 mm): F.Silkscreen 上的 PCB 文本 'ESP32 Antenna Keepout'
+    @(30.0000 mm, 2.8000 mm): F.Silkscreen 上的 PCB 文本 'PETA Pet Vest Main Board v1.0'
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(56.0000 mm, 10.2500 mm): U8 的参考字段
+    @(59.0000 mm, 10.2000 mm): FPC-OLED 的封装文本 (OLED 1.54in I2C),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(56.0000 mm, 10.2500 mm): U8 的参考字段
+    @(30.2500 mm, 7.0000 mm): U4 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(56.0000 mm, 17.9500 mm): U8 的封装文本 (PAM8403),
+    @(30.2500 mm, 7.0000 mm): U4 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(59.0000 mm, 10.2000 mm): FPC-OLED 的封装文本 (OLED 1.54in I2C),
+    @(30.2500 mm, 7.0000 mm): U4 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(42.0000 mm, 21.0000 mm): J3 的 矩形, 位于 F.Silkscreen
+    @(30.2500 mm, 7.0000 mm): U4 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(52.5000 mm, 11.2500 mm): U8 的 矩形, 位于 F.Silkscreen
+    @(30.2500 mm, 7.0000 mm): U4 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(42.0000 mm, 21.0000 mm): J3 的 矩形, 位于 F.Silkscreen
+    @(60.0000 mm, 17.5000 mm): J4 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(9.0000 mm, 25.0000 mm): FPC-IMU 的 矩形, 位于 F.Silkscreen
+    @(5.5000 mm, 24.7000 mm): J2 的封装文本 (Battery 1800mAh),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(13.0000 mm, 30.2000 mm): FPC-IMU 的封装文本 (FPC IMU x6 (0.5mm)),
+    @(13.0000 mm, 31.0000 mm): FPC-BIO 的参考字段
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(42.0000 mm, 21.0000 mm): J3 的 矩形, 位于 F.Silkscreen
+    @(43.0000 mm, 26.2000 mm): U4 的封装文本 (ESP32-S3-WROOM-1-N8R8),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(54.0000 mm, 33.0000 mm): U5 的 矩形, 位于 F.Silkscreen
+    @(42.0000 mm, 21.0000 mm): J3 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(58.0000 mm, 40.2000 mm): U5 的封装文本 (W25Q64 SPI Flash),
+    @(60.0000 mm, 40.7500 mm): U6 的参考字段
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(54.0000 mm, 33.0000 mm): U5 的 矩形, 位于 F.Silkscreen
+    @(51.0000 mm, 34.2000 mm): J3 的封装文本 (MicroSD (SPI)),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(36.5000 mm, 42.5000 mm): MK1 的 矩形, 位于 F.Silkscreen
+    @(41.0000 mm, 42.2000 mm): R4 的参考字段
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(40.0000 mm, 43.2000 mm): R4 的 矩形, 位于 F.Silkscreen
+    @(36.5000 mm, 42.5000 mm): MK1 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(36.5000 mm, 42.5000 mm): MK1 的 矩形, 位于 F.Silkscreen
+    @(32.0000 mm, 44.2000 mm): U7 的封装文本 (TCA9548A I2C mux),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(39.0000 mm, 41.5000 mm): MK1 的参考字段
+    @(37.0000 mm, 40.4000 mm): R1 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(39.0000 mm, 41.5000 mm): MK1 的参考字段
+    @(41.0000 mm, 42.2000 mm): R4 的参考字段
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(13.0000 mm, 37.2000 mm): FPC-BIO 的封装文本 (FPC MAX30102+TMP117),
+    @(16.0000 mm, 38.0000 mm): U1 的参考字段
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(12.5000 mm, 39.0000 mm): U1 的 矩形, 位于 F.Silkscreen
+    @(18.5000 mm, 36.2500 mm): J5 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(12.5000 mm, 39.0000 mm): U1 的 矩形, 位于 F.Silkscreen
+    @(21.0000 mm, 40.9500 mm): J5 的封装文本 (Collar mic),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(12.5000 mm, 39.0000 mm): U1 的 矩形, 位于 F.Silkscreen
+    @(20.0000 mm, 42.6000 mm): C1 的参考字段
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(12.5000 mm, 39.0000 mm): U1 的 矩形, 位于 F.Silkscreen
+    @(19.0000 mm, 43.6000 mm): C1 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(18.5000 mm, 36.2500 mm): J5 的 矩形, 位于 F.Silkscreen
+    @(13.0000 mm, 37.2000 mm): FPC-BIO 的封装文本 (FPC MAX30102+TMP117),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(18.5000 mm, 36.2500 mm): J5 的 矩形, 位于 F.Silkscreen
+    @(21.7500 mm, 38.5000 mm): U2 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(21.7500 mm, 38.5000 mm): U2 的 矩形, 位于 F.Silkscreen
+    @(22.0000 mm, 38.2000 mm): C3 的参考字段
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(21.7500 mm, 38.5000 mm): U2 的 矩形, 位于 F.Silkscreen
+    @(32.0000 mm, 44.2000 mm): U7 的封装文本 (TCA9548A I2C mux),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(21.0000 mm, 39.2000 mm): C3 的 矩形, 位于 F.Silkscreen
+    @(21.7500 mm, 38.5000 mm): U2 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(18.5000 mm, 36.2500 mm): J5 的 矩形, 位于 F.Silkscreen
+    @(21.0000 mm, 39.2000 mm): C3 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(27.0000 mm, 38.2000 mm): C4 的 矩形, 位于 F.Silkscreen
+    @(21.7500 mm, 38.5000 mm): U2 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(28.0000 mm, 37.2000 mm): C4 的参考字段
+    @(28.5000 mm, 37.0000 mm): U7 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(28.0000 mm, 37.2000 mm): C4 的参考字段
+    @(32.0000 mm, 36.4500 mm): Q1 的封装文本 (SI2302 power gate),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(27.0000 mm, 38.2000 mm): C4 的 矩形, 位于 F.Silkscreen
+    @(28.5000 mm, 37.0000 mm): U7 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(32.0000 mm, 36.0000 mm): U7 的参考字段
+    @(32.0000 mm, 36.4500 mm): Q1 的封装文本 (SI2302 power gate),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(28.5000 mm, 37.0000 mm): U7 的 矩形, 位于 F.Silkscreen
+    @(32.0000 mm, 36.4500 mm): Q1 的封装文本 (SI2302 power gate),
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(35.0000 mm, 41.0000 mm): C5 的参考字段
+    @(28.5000 mm, 37.0000 mm): U7 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(34.0000 mm, 42.0000 mm): C5 的 矩形, 位于 F.Silkscreen
+    @(28.5000 mm, 37.0000 mm): U7 的 矩形, 位于 F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(29.5000 mm, 30.7500 mm): Q1 的 矩形, 位于 F.Silkscreen
+    @(29.0000 mm, 29.6000 mm): R2 的 矩形, 位于 F.Silkscreen
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(30.0000 mm, 2.8000 mm): F.Silkscreen 上的 PCB 文本 'PETA Pet Vest Main Board v1.0'
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(43.0000 mm, 3.5000 mm): F.Silkscreen 上的 PCB 文本 'ESP32 Antenna Keepout'
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(6.0000 mm, 37.5000 mm): J1 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(6.0000 mm, 46.7000 mm): J1 的封装文本 (USB-C 5V in),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(5.5000 mm, 17.5000 mm): J2 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(5.5000 mm, 24.7000 mm): J2 的封装文本 (Battery 1800mAh),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(16.0000 mm, 38.0000 mm): U1 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(16.0000 mm, 46.2000 mm): U1 的封装文本 (TP4056 + DW01A),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(25.0000 mm, 37.5000 mm): U2 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(25.0000 mm, 46.7000 mm): U2 的封装文本 (AMS1117-3.3),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(16.0000 mm, 7.5000 mm): U3 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(16.0000 mm, 22.7000 mm): U3 的封装文本 (ATGM336H GPS+BDS),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(43.0000 mm, 6.0000 mm): U4 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(43.0000 mm, 26.2000 mm): U4 的封装文本 (ESP32-S3-WROOM-1-N8R8),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(58.0000 mm, 32.0000 mm): U5 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(58.0000 mm, 40.2000 mm): U5 的封装文本 (W25Q64 SPI Flash),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(51.0000 mm, 20.0000 mm): J3 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(51.0000 mm, 34.2000 mm): J3 的封装文本 (MicroSD (SPI)),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(60.0000 mm, 40.7500 mm): U6 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(60.0000 mm, 47.4500 mm): U6 的封装文本 (PCF8563 RTC),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(32.0000 mm, 36.0000 mm): U7 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(32.0000 mm, 44.2000 mm): U7 的封装文本 (TCA9548A I2C mux),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(32.0000 mm, 29.7500 mm): Q1 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(32.0000 mm, 36.4500 mm): Q1 的封装文本 (SI2302 power gate),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 10.2500 mm): U8 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 17.9500 mm): U8 的封装文本 (PAM8403),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(63.0000 mm, 16.5000 mm): J4 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(63.0000 mm, 23.7000 mm): J4 的封装文本 (Speaker 8R),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(39.0000 mm, 41.5000 mm): MK1 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(39.0000 mm, 47.7000 mm): MK1 的封装文本 (Mic (talkback)),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(13.0000 mm, 24.0000 mm): FPC-IMU 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(13.0000 mm, 30.2000 mm): FPC-IMU 的封装文本 (FPC IMU x6 (0.5mm)),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(13.0000 mm, 31.0000 mm): FPC-BIO 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(13.0000 mm, 37.2000 mm): FPC-BIO 的封装文本 (FPC MAX30102+TMP117),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(21.0000 mm, 35.2500 mm): J5 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(21.0000 mm, 40.9500 mm): J5 的封装文本 (Collar mic),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(52.0000 mm, 41.0000 mm): J6 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(52.0000 mm, 47.2000 mm): J6 的封装文本 (WS2812 strip),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(46.0000 mm, 41.0000 mm): J7 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(46.0000 mm, 47.2000 mm): J7 的封装文本 (Vib motor),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(59.0000 mm, 4.0000 mm): FPC-OLED 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(59.0000 mm, 10.2000 mm): FPC-OLED 的封装文本 (OLED 1.54in I2C),
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(20.0000 mm, 42.6000 mm): C1 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(23.0000 mm, 42.8000 mm): C2 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(22.0000 mm, 38.2000 mm): C3 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(28.0000 mm, 37.2000 mm): C4 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(35.0000 mm, 41.0000 mm): C5 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(38.0000 mm, 39.4000 mm): R1 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(30.0000 mm, 28.6000 mm): R2 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(36.0000 mm, 27.4000 mm): C6 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 39.4000 mm): R3 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(26.0000 mm, 34.4000 mm): C7 的参考字段
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(41.0000 mm, 42.2000 mm): R4 的参考字段
+
+** Found 145 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(3.5000 mm, 42.0000 mm): F.Cu 上 J1 的焊盘 [GND]
+    @(8.5000 mm, 42.0000 mm): F.Cu 上 J1 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.0000 mm, 18.0000 mm): F.Cu 上 U3 的焊盘 [GND]
+    @(6.5000 mm, 21.0000 mm): F.Cu 上 J2 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [GND]
+    @(6.5000 mm, 21.0000 mm): F.Cu 上 J2 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.2500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [GND]
+    @(14.2500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.2500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [GND]
+    @(8.5000 mm, 42.0000 mm): F.Cu 上 J1 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(13.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [GND]
+    @(15.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(13.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [GND]
+    @(11.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.2500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [GND]
+    @(15.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(19.5000 mm, 44.2000 mm): F.Cu 上 C1 的焊盘 [GND]
+    @(18.0000 mm, 43.5000 mm): F.Cu 上 U1 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(19.5000 mm, 44.2000 mm): F.Cu 上 C1 的焊盘 [GND]
+    @(22.5000 mm, 44.4000 mm): F.Cu 上 C2 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.0000 mm, 38.0000 mm): F.Cu 上 J5 的焊盘 [GND]
+    @(21.5000 mm, 39.8000 mm): F.Cu 上 C3 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.0000 mm, 38.0000 mm): F.Cu 上 J5 的焊盘 [GND]
+    @(14.2500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.5000 mm, 44.4000 mm): F.Cu 上 C2 的焊盘 [GND]
+    @(25.0000 mm, 43.3000 mm): F.Cu 上 U2 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(25.0000 mm, 40.1000 mm): F.Cu 上 U2 的焊盘 [GND]
+    @(21.5000 mm, 39.8000 mm): F.Cu 上 C3 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(25.0000 mm, 43.3000 mm): F.Cu 上 U2 的焊盘 [GND]
+    @(25.0000 mm, 40.1000 mm): F.Cu 上 U2 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(25.5000 mm, 36.0000 mm): F.Cu 上 C7 的焊盘 [GND]
+    @(29.5000 mm, 30.2000 mm): F.Cu 上 R2 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.5000 mm, 38.8000 mm): F.Cu 上 C4 的焊盘 [GND]
+    @(25.0000 mm, 40.1000 mm): F.Cu 上 U2 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.5000 mm, 38.8000 mm): F.Cu 上 C4 的焊盘 [GND]
+    @(25.5000 mm, 36.0000 mm): F.Cu 上 C7 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(29.5000 mm, 30.2000 mm): F.Cu 上 R2 的焊盘 [GND]
+    @(35.5000 mm, 29.0000 mm): F.Cu 上 C6 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+    @(30.2500 mm, 15.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.2500 mm, 13.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(30.2500 mm, 15.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.2500 mm, 21.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(30.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.2500 mm, 23.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(30.2500 mm, 21.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.4500 mm, 41.9000 mm): F.Cu 上 U7 的焊盘 [GND]
+    @(37.5000 mm, 41.0000 mm): F.Cu 上 R1 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.5000 mm, 29.0000 mm): F.Cu 上 C6 的焊盘 [GND]
+    @(36.0000 mm, 36.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5000 mm, 41.0000 mm): F.Cu 上 R1 的焊盘 [GND]
+    @(36.0000 mm, 36.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.0000 mm, 43.7500 mm): F.Cu 上 MK1 的焊盘 [GND]
+    @(37.5000 mm, 41.0000 mm): F.Cu 上 R1 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5000 mm, 29.5000 mm): F.Cu 上 J3 的焊盘 [GND]
+    @(42.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5000 mm, 29.5000 mm): F.Cu 上 J3 的焊盘 [GND]
+    @(35.5000 mm, 29.0000 mm): F.Cu 上 C6 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(42.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.0000 mm, 44.0000 mm): F.Cu 上 J7 的焊盘 [GND]
+    @(47.5000 mm, 41.0000 mm): F.Cu 上 R3 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.0000 mm, 44.0000 mm): F.Cu 上 J7 的焊盘 [GND]
+    @(53.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [GND]
+    @(57.3000 mm, 43.3500 mm): F.Cu 上 U6 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.0000 mm, 15.5000 mm): F.Cu 上 U8 的焊盘 [GND]
+    @(55.7500 mm, 15.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.3000 mm, 37.9000 mm): F.Cu 上 U5 的焊盘 [GND]
+    @(57.3000 mm, 43.3500 mm): F.Cu 上 U6 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 13.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(58.2500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 15.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(57.5000 mm, 15.5000 mm): 走线 [GND] (B.Cu), 长度: 6.3640 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 15.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(55.7500 mm, 13.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 21.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(55.7500 mm, 19.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 21.0000 mm): F.Cu 上 U4 的焊盘 [GND]
+    @(52.0000 mm, 20.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.2500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [GND]
+    @(58.2500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.7000 mm, 35.3500 mm): F.Cu 上 U5 的焊盘 [GND]
+    @(55.3000 mm, 37.9000 mm): F.Cu 上 U5 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.7000 mm, 35.3500 mm): F.Cu 上 U5 的焊盘 [GND]
+    @(58.0000 mm, 30.0000 mm): 过孔 [GND] (F.Cu - B.Cu)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(57.5000 mm, 15.5000 mm): 走线 [GND] (B.Cu), 长度: 6.3640 mm
+    @(62.0000 mm, 20.0000 mm): F.Cu 上 J4 的焊盘 [GND]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [+3V3]
+    @(13.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [+3V3]
+    @(8.0000 mm, 12.0000 mm): F.Cu 上 U3 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(13.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [+3V3]
+    @(14.7500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.7500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [+3V3]
+    @(12.7500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [+3V3]
+    @(13.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(20.5000 mm, 44.2000 mm): F.Cu 上 C1 的焊盘 [+3V3]
+    @(23.5000 mm, 44.4000 mm): F.Cu 上 C2 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.0000 mm, 38.0000 mm): F.Cu 上 J5 的焊盘 [+3V3]
+    @(14.7500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.5000 mm, 39.8000 mm): F.Cu 上 C3 的焊盘 [+3V3]
+    @(22.0000 mm, 38.0000 mm): F.Cu 上 J5 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.5000 mm, 39.8000 mm): F.Cu 上 C3 的焊盘 [+3V3]
+    @(23.5000 mm, 44.4000 mm): F.Cu 上 C2 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.5000 mm, 44.4000 mm): F.Cu 上 C2 的焊盘 [+3V3]
+    @(26.9000 mm, 43.3000 mm): 走线 [+3V3] (B.Cu), 长度: 1.8385 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.9000 mm, 43.3000 mm): 走线 [+3V3] (B.Cu), 长度: 1.8385 mm
+    @(26.9000 mm, 43.3000 mm): F.Cu 上 U2 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.5000 mm, 38.8000 mm): F.Cu 上 C4 的焊盘 [+3V3]
+    @(26.5000 mm, 36.0000 mm): F.Cu 上 C7 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(29.5500 mm, 41.9000 mm): F.Cu 上 U7 的焊盘 [+3V3]
+    @(28.5000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 32.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(29.5500 mm, 41.9000 mm): F.Cu 上 U7 的焊盘 [+3V3]
+    @(28.5000 mm, 38.8000 mm): F.Cu 上 C4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.5000 mm, 31.5000 mm): 走线 [+3V3] (B.Cu), 长度: 2.5000 mm
+    @(32.0000 mm, 31.5000 mm): F.Cu 上 Q1 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.5000 mm, 31.5000 mm): 走线 [+3V3] (B.Cu), 长度: 2.5000 mm
+    @(30.5000 mm, 30.2000 mm): F.Cu 上 R2 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.5000 mm, 42.6000 mm): F.Cu 上 C5 的焊盘 [+3V3]
+    @(36.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 11.6000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.5000 mm, 29.0000 mm): F.Cu 上 C6 的焊盘 [+3V3]
+    @(36.0000 mm, 33.0000 mm): 走线 [+3V3] (B.Cu), 长度: 2.1213 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.5000 mm, 29.0000 mm): F.Cu 上 C6 的焊盘 [+3V3]
+    @(40.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.0000 mm, 43.7500 mm): F.Cu 上 MK1 的焊盘 [+3V3]
+    @(36.0000 mm, 44.6000 mm): 走线 [+3V3] (B.Cu), 长度: 11.6000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.0000 mm, 43.7500 mm): F.Cu 上 MK1 的焊盘 [+3V3]
+    @(41.5000 mm, 43.8000 mm): F.Cu 上 R4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.5000 mm, 41.0000 mm): F.Cu 上 R1 的焊盘 [+3V3]
+    @(38.0000 mm, 43.7500 mm): F.Cu 上 MK1 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+    @(30.2500 mm, 17.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5000 mm, 23.5000 mm): F.Cu 上 J3 的焊盘 [+3V3]
+    @(40.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5000 mm, 23.5000 mm): F.Cu 上 J3 的焊盘 [+3V3]
+    @(46.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+    @(55.7500 mm, 23.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.5000 mm, 41.0000 mm): F.Cu 上 R3 的焊盘 [+3V3]
+    @(52.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.5000 mm, 41.0000 mm): F.Cu 上 R3 的焊盘 [+3V3]
+    @(41.5000 mm, 43.8000 mm): F.Cu 上 R4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 17.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+    @(55.7500 mm, 23.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.6000 mm, 12.5000 mm): 走线 [+3V3] (B.Cu), 长度: 1.4000 mm
+    @(55.7500 mm, 17.0000 mm): F.Cu 上 U4 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.0000 mm, 12.5000 mm): 走线 [+3V3] (B.Cu), 长度: 0.5000 mm
+    @(58.7500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.6000 mm, 12.5000 mm): 走线 [+3V3] (B.Cu), 长度: 1.4000 mm
+    @(58.0000 mm, 12.5000 mm): F.Cu 上 U8 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.7000 mm, 34.7000 mm): 走线 [+3V3] (B.Cu), 长度: 0.6000 mm
+    @(60.7000 mm, 34.1000 mm): F.Cu 上 U5 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.7000 mm, 34.7000 mm): 走线 [+3V3] (B.Cu), 长度: 0.6000 mm
+    @(55.3000 mm, 34.1000 mm): F.Cu 上 U5 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.7500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [+3V3]
+    @(58.7500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [+3V3]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(4.5000 mm, 21.0000 mm): 走线 [+BATT] (B.Cu), 长度: 0.0000 mm
+    @(4.5000 mm, 21.0000 mm): F.Cu 上 J2 的焊盘 [+BATT]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.0000 mm, 40.5000 mm): 走线 [+BATT] (B.Cu), 长度: 2.0000 mm
+    @(14.0000 mm, 43.5000 mm): F.Cu 上 U1 的焊盘 [+BATT]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.0000 mm, 44.0000 mm): 走线 [+BATT] (B.Cu), 长度: 3.5000 mm
+    @(17.0000 mm, 40.5000 mm): F.Cu 上 U1 的焊盘 [+BATT]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.0000 mm, 40.5000 mm): F.Cu 上 U1 的焊盘 [USB5V]
+    @(6.0000 mm, 43.5000 mm): F.Cu 上 J1 的焊盘 [USB5V]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.0000 mm, 40.5000 mm): F.Cu 上 U1 的焊盘 [USB5V]
+    @(14.0000 mm, 40.5000 mm): F.Cu 上 U1 的焊盘 [USB5V]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.1000 mm, 43.3000 mm): F.Cu 上 U2 的焊盘 [USB5V]
+    @(15.0000 mm, 40.5000 mm): F.Cu 上 U1 的焊盘 [USB5V]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [I2C_SDA]
+    @(30.2500 mm, 12.4500 mm): 走线 [I2C_SDA] (B.Cu), 长度: 29.4500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.0000 mm, 5.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 2.2000 mm
+    @(33.2000 mm, 9.5000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 4.1719 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.2000 mm, 7.0000 mm): 走线 [I2C_SDA] (B.Cu), 长度: 1.0500 mm
+    @(57.2500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [I2C_SDA]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(57.2500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [I2C_SDA]
+    @(59.2500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [I2C_SDA]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.9500 mm, 41.9000 mm): F.Cu 上 U7 的焊盘 [I2C_SCL]
+    @(30.9500 mm, 8.1500 mm): 走线 [I2C_SCL] (B.Cu), 长度: 33.7500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(31.6000 mm, 7.5000 mm): 过孔 [I2C_SCL] (F.Cu - B.Cu)
+    @(38.0000 mm, 5.0000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 2.8000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [I2C_SCL]
+    @(31.6000 mm, 7.5000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 0.9192 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.8000 mm, 7.0000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.9500 mm
+    @(57.7500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [I2C_SCL]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.8000 mm, 7.0000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.9500 mm
+    @(59.7500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [I2C_SCL]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.7500 mm, 7.0000 mm): F.Cu 上 FPC-OLED 的焊盘 [I2C_SCL]
+    @(59.7500 mm, 8.8000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 3.7477 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.7000 mm, 41.9000 mm): 走线 [I2C_SCL] (B.Cu), 长度: 1.4500 mm
+    @(62.7000 mm, 43.3500 mm): F.Cu 上 U6 的焊盘 [I2C_SCL]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.2500 mm, 11.0000 mm): F.Cu 上 U4 的焊盘 [SPI_SCK]
+    @(30.2500 mm, 19.0000 mm): F.Cu 上 U4 的焊盘 [SPI_SCK]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.0000 mm, 9.6000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 12.1622 mm
+    @(30.2500 mm, 11.0000 mm): F.Cu 上 U4 的焊盘 [SPI_SCK]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.6000 mm, 24.7000 mm): 过孔 [SPI_SCK] (F.Cu - B.Cu)
+    @(39.0000 mm, 24.0000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 11.3137 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5000 mm, 24.7000 mm): F.Cu 上 J3 的焊盘 [SPI_SCK]
+    @(41.6000 mm, 24.7000 mm): 走线 [SPI_SCK] (B.Cu), 长度: 0.9000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.6500 mm, 36.6500 mm): 走线 [SPI_SCK] (B.Cu), 长度: 2.6500 mm
+    @(55.3000 mm, 36.6500 mm): F.Cu 上 U5 的焊盘 [SPI_SCK]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.6000 mm, 27.1000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 0.9000 mm
+    @(42.5000 mm, 27.1000 mm): F.Cu 上 J3 的焊盘 [SPI_MISO]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.0000 mm, 28.0000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 0.0000 mm
+    @(50.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [SPI_MISO]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.3000 mm, 37.9000 mm): 走线 [SPI_MISO] (B.Cu), 长度: 1.3000 mm
+    @(55.3000 mm, 35.3500 mm): F.Cu 上 U5 的焊盘 [SPI_MISO]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.0000 mm, 24.0000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 9.8995 mm
+    @(41.6000 mm, 22.2000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 3.7000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5000 mm, 25.9000 mm): F.Cu 上 J3 的焊盘 [SPI_MOSI]
+    @(41.6000 mm, 25.9000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 0.9000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.6000 mm, 25.9000 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 0.9000 mm
+    @(48.0000 mm, 25.0000 mm): F.Cu 上 U4 的焊盘 [SPI_MOSI]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.6500 mm, 36.6500 mm): 走线 [SPI_MOSI] (B.Cu), 长度: 8.0500 mm
+    @(60.7000 mm, 36.6500 mm): F.Cu 上 U5 的焊盘 [SPI_MOSI]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.3000 mm, 38.9000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 2.3000 mm
+    @(60.7000 mm, 37.9000 mm): F.Cu 上 U5 的焊盘 [FLASH_CS]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 11.0000 mm): F.Cu 上 U4 的焊盘 [FLASH_CS]
+    @(43.0000 mm, 24.0000 mm): 走线 [FLASH_CS] (B.Cu), 长度: 1.4142 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.0000 mm, 17.0000 mm): 走线 [TF_CS] (B.Cu), 长度: 3.0594 mm
+    @(55.7500 mm, 9.0000 mm): F.Cu 上 U4 的焊盘 [TF_CS]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5000 mm, 28.3000 mm): F.Cu 上 J3 的焊盘 [TF_CS]
+    @(41.6000 mm, 28.3000 mm): 走线 [TF_CS] (B.Cu), 长度: 0.9000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.4000 mm, 14.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 20.4000 mm
+    @(8.0000 mm, 14.0000 mm): F.Cu 上 U3 的焊盘 [GNSS_TX]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.2500 mm, 9.0000 mm): F.Cu 上 U4 的焊盘 [GNSS_TX]
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_TX] (B.Cu), 长度: 7.0711 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.4000 mm, 16.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 22.4000 mm
+    @(8.0000 mm, 16.0000 mm): F.Cu 上 U3 的焊盘 [GNSS_RX]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.0000 mm, 19.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 2.6306 mm
+    @(33.4000 mm, 19.0000 mm): 走线 [GNSS_RX] (B.Cu), 长度: 4.2426 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [I2S_DOUT]
+    @(53.5000 mm, 12.5000 mm): 走线 [I2S_DOUT] (B.Cu), 长度: 0.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.5000 mm, 12.5000 mm): 走线 [I2S_DOUT] (B.Cu), 长度: 0.5000 mm
+    @(54.0000 mm, 12.5000 mm): F.Cu 上 U8 的焊盘 [I2S_DOUT]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.6000 mm, 45.4000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 0.6185 mm
+    @(38.0000 mm, 45.2500 mm): F.Cu 上 MK1 的焊盘 [I2S_DIN]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.0000 mm, 24.0000 mm): 走线 [I2S_DIN] (B.Cu), 长度: 3.2016 mm
+    @(42.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [I2S_DIN]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.0000 mm, 18.0000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 4.0000 mm
+    @(54.0000 mm, 14.0000 mm): F.Cu 上 U8 的焊盘 [I2S_BCLK]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.0000 mm, 18.0000 mm): 走线 [I2S_BCLK] (B.Cu), 长度: 4.0000 mm
+    @(44.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [I2S_BCLK]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.0000 mm, 45.1000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 0.1500 mm
+    @(40.0000 mm, 45.2500 mm): F.Cu 上 MK1 的焊盘 [I2S_LRCK]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [I2S_LRCK]
+    @(45.0000 mm, 24.0000 mm): 走线 [I2S_LRCK] (B.Cu), 长度: 16.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [PWR_EN]
+    @(47.0000 mm, 5.0000 mm): 走线 [PWR_EN] (B.Cu), 长度: 2.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [PWR_EN]
+    @(30.5000 mm, 33.0000 mm): F.Cu 上 Q1 的焊盘 [PWR_EN]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [LED_DO]
+    @(47.0000 mm, 24.0000 mm): 走线 [LED_DO] (B.Cu), 长度: 5.6569 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(51.0000 mm, 41.5000 mm): 走线 [LED_DO] (B.Cu), 长度: 2.5000 mm
+    @(51.0000 mm, 44.0000 mm): F.Cu 上 J6 的焊盘 [LED_DO]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.5000 mm, 42.5000 mm): 走线 [VIB] (B.Cu), 长度: 2.9155 mm
+    @(45.0000 mm, 44.0000 mm): F.Cu 上 J7 的焊盘 [VIB]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.0000 mm, 24.0000 mm): 走线 [VIB] (B.Cu), 长度: 2.1213 mm
+    @(50.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [VIB]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(20.0000 mm, 38.0000 mm): F.Cu 上 J5 的焊盘 [MIC_ENV]
+    @(22.0000 mm, 37.0000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 1.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.0000 mm, 7.0000 mm): F.Cu 上 U4 的焊盘 [MIC_ENV]
+    @(49.0000 mm, 5.0000 mm): 走线 [MIC_ENV] (B.Cu), 长度: 0.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SDA]
+    @(10.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SDA]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 3.7500 mm
+    @(12.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SDA]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.2500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SDA]
+    @(17.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 3.7500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.3500 mm, 41.9000 mm): F.Cu 上 U7 的焊盘 [FPC_I2C_SDA]
+    @(32.3500 mm, 41.9000 mm): 走线 [FPC_I2C_SDA] (B.Cu), 长度: 5.5154 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SCL]
+    @(10.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SCL]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 4.2500 mm
+    @(12.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SCL]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.7500 mm, 27.0000 mm): F.Cu 上 FPC-IMU 的焊盘 [FPC_I2C_SCL]
+    @(18.0000 mm, 27.0000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 4.2500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.0500 mm, 41.9000 mm): F.Cu 上 U7 的焊盘 [FPC_I2C_SCL]
+    @(33.0500 mm, 41.9000 mm): 走线 [FPC_I2C_SCL] (B.Cu), 长度: 6.0811 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.0000 mm, 34.0000 mm): 走线 [SDA1] (B.Cu), 长度: 10.2500 mm
+    @(11.2500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [SDA1]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(13.2500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [SDA1]
+    @(23.0000 mm, 34.0000 mm): 走线 [SDA1] (B.Cu), 长度: 10.2500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.8000 mm, 34.0000 mm): 走线 [SCL1] (B.Cu), 长度: 10.5500 mm
+    @(11.7500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [SCL1]
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(13.7500 mm, 34.0000 mm): F.Cu 上 FPC-BIO 的焊盘 [SCL1]
+    @(23.8000 mm, 34.0000 mm): 走线 [SCL1] (B.Cu), 长度: 10.5500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.5000 mm, 33.0000 mm): 走线 [PWR_OUT] (B.Cu), 长度: 3.0000 mm
+    @(33.5000 mm, 33.0000 mm): F.Cu 上 Q1 的焊盘 [PWR_OUT]
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

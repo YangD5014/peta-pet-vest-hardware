@@ -1,0 +1,6 @@
+{
+  "board": {"design_settings": {}, "layer_pairs": []},
+  "meta": {"filename": "peta_vest_main.kicad_pro", "version": 3},
+  "net_settings": {"classes": [{"name": "Default", "bus_width": 12, "clearance": 0.2, "diff_pair_width": 0, "diff_pair_gap": 0, "diff_pair_via_gap": 0.25, "netclass": "", "trace_width": 0.25, "via_dia": 0.6, "via_drill": 0.3}]},
+  "sheets": [], "text_variables": {}
+}

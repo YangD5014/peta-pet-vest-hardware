@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# KiCad — 工程临时文件 & 导出物（按需保留 gerber 再手动 remove）
+*.bak
+*.tmp
+*.orig
+*.drc
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-check.html
+*-erc.html
+*-drc.html
+
+# KiCad 插件临时目录 / 预览缓存
+pipelines/
+downloads/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+
+# 日志 / 系统
+*.log
+Thumbs.db
